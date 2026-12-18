@@ -3,7 +3,8 @@ This is a version 2 of our RUDP project, reconstructed in C.
 The original Python version can be found in: https://github.com/famraz/RUDP-PeerNet.git
 
 # PROJECT 
-# P2P group chat and file sharing over UDP (C project: A + B + C integrated)
+
+## P2P group chat and file sharing over UDP (C project: A + B + C integrated)
 Plain C11, POSIX sockets and pthreads. Linux, macOS, or WSL on Windows. No libraries to install (own SHA-256).
 
 ## Details
