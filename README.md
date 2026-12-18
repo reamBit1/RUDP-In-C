@@ -109,5 +109,3 @@ OWNER: ALL
 -> report/REPORT.md, INTEGRATION_NOTES.md
 Report and integration details
 OWNER: ALL
-
-| report/REPORT.md, STUDY_GUIDE.md                        | all   | Report and study guide                                                                  |
